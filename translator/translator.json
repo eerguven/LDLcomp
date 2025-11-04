@@ -1,0 +1,9 @@
+{
+  "cultural_date_format": "%d-%m-%Y",
+  "languages": ["English", "Türkçe"],
+  "translation": [
+      {"English": "Hello", "Türkçe": "Merhaba"},
+      {"English": "Change Language", "Türkçe": "Dil Değiştir"},
+      {"English": "About", "Türkçe": "Hakkında"}
+    ]
+}
